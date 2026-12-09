@@ -1,7 +1,8 @@
 name: SpearAttributeSwapFixer
-version: '2.3.1'
+version: '3.0.0'
 main: id.ezra.spearswap.SpearSwapFixerPlugin
 api-version: '1.21'
+website: https://github.com/Natzxdev/SpearAttributeSwapFixer
 description: "SpearAttributeSwapFixer - zero cooldown spear after a hotbar swipe"
 commands:
   spearswapfixer:

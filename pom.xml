@@ -6,10 +6,11 @@
 
     <groupId>id.ezra</groupId>
     <artifactId>SpearAttributeSwapFixer</artifactId>
-    <version>2.3.1</version>
+    <version>3.0.0</version>
     <packaging>jar</packaging>
 
     <name>SpearAttributeSwapFixer</name>
+    <url>https://github.com/Natzxdev/SpearAttributeSwapFixer</url>
 
     <properties>
         <java.version>21</java.version>
@@ -43,7 +44,7 @@
     </dependencies>
 
     <build>
-        <finalName>SpearAttributeSwapFixer-2.3.1</finalName>
+        <finalName>SpearAttributeSwapFixer-3.0.0</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
