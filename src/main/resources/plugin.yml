@@ -1,5 +1,5 @@
 name: SpearAttributeSwapFixer
-version: '3.0.0'
+version: '3.0.1'
 main: id.ezra.spearswap.SpearSwapFixerPlugin
 api-version: '1.21'
 website: https://github.com/Natzxdev/SpearAttributeSwapFixer

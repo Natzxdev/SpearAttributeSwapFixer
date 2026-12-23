@@ -1,6 +1,6 @@
 # SpearAttributeSwapFixer
 
-A server-side plugin for **Spigot, Bukkit and Paper** (1.21.11 to 26.4). Every time you swipe your hotbar to a spear, you get **one** spear jab with no attack cooldown, so the Lunge dash is instantly available. After that jab, the normal vanilla cooldown applies until your next swipe. Without a swipe, nothing changes.
+A server-side plugin for **Spigot, Bukkit and Paper** (1.21.11 to 26.4.1). Every time you swipe your hotbar to a spear, you get **one** spear jab with no attack cooldown, so the Lunge dash is instantly available. After that jab, the normal vanilla cooldown applies until your next swipe. Without a swipe, nothing changes.
 
 ## How it works
 
@@ -19,8 +19,8 @@ The plugin only removes the cooldown, so Lunge is still blocked by:
 
 ## Compatibility
 
-- Spigot, Bukkit, Paper and forks (Purpur etc.) 1.21.11 to 26.4
-- Java 21
+- Spigot, Bukkit, Paper and forks (Purpur etc.) 1.21.11 to 26.4.1
+- Java 21 for 1.21.11 servers, Java 25 for 26.x servers
 - Not for Folia (the plugin disables itself there)
 
 ## Installation
@@ -52,7 +52,7 @@ Requires Java 21 and Maven.
 
 ```sh
 mvn clean package
-# output: target/SpearAttributeSwapFixer-3.0.0.jar
+# output: target/SpearAttributeSwapFixer-3.0.1.jar
 ```
 
 ## Metrics
@@ -66,6 +66,10 @@ Source code and issues: https://github.com/Natzxdev/SpearAttributeSwapFixer
 ## Credits
 
 Inspired by Paper Attribute Swap Fixer by SalmonBlock.
+
+## AI disclosure
+
+Parts of this project were written with the help of AI (Claude).
 
 ## License
 
